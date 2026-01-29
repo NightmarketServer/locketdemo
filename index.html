@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fake Locket Gold Demo</title>
+</head>
+<body>
+  <h1>Fake Locket Gold Demo</h1>
+  <input id="username" placeholder="Enter username">
+  <button onclick="getGold()">Get Fake Gold</button>
+  <pre id="result"></pre>
+
+  <script>
+    async function getGold() {
+      const username = document.getElementById("username").value;
+      const resp = await fetch("https://locketweb.your-subdomain.workers.dev", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ username })
+      });
+      const data = await resp.json();
+      document.getElementById("result").textContent = JSON.stringify(data, null, 2);
+    }
+  </script>
+</body>
+</html>
