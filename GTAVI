@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+    <key>ConsentText</key>
+    <dict>
+        <key>default</key>
+        <string>Install GTA Hub Web App</string>
+    </dict>
+
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+
+            <!-- Mở như app -->
+            <key>FullScreen</key>
+            <true/>
+
+            <!-- Cho phép mở ngoài scope của manifest -->
+            <key>IgnoreManifestScope</key>
+            <true/>
+
+            <!-- Cho phép xóa -->
+            <key>IsRemovable</key>
+            <true/>
+
+            <!-- Tên dưới icon -->
+            <key>Label</key>
+            <string>GTA Hub</string>
+
+            <key>PayloadDescription</key>
+            <string>GTA Hub WebClip</string>
+
+            <key>PayloadDisplayName</key>
+            <string>GTA Hub</string>
+
+            <!-- Identifier -->
+            <key>PayloadIdentifier</key>
+            <string>com.nightmarket.webclip.gtahub</string>
+
+            <key>PayloadOrganization</key>
+            <string>NightMarket Server</string>
+
+            <key>PayloadType</key>
+            <string>com.apple.webClip.managed</string>
+
+            <!-- UUID riêng -->
+            <key>PayloadUUID</key>
+            <string>1E95D0A8-AB1E-4E52-94B0-67C6D0EAE101</string>
+
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+
+            <!-- Không thêm hiệu ứng bóng icon -->
+            <key>Precomposed</key>
+            <true/>
+
+            <!-- URL -->
+            <key>URL</key>
+            <string>https://grandtheftgta.com/</string>
+
+        </dict>
+    </array>
+
+    <key>PayloadDescription</key>
+    <string>GTA Hub Web Application</string>
+
+    <key>PayloadDisplayName</key>
+    <string>GTA Hub</string>
+
+    <key>PayloadIdentifier</key>
+    <string>com.nightmarket.profile.gtahub</string>
+
+    <key>PayloadOrganization</key>
+    <string>NightMarket Server</string>
+
+    <!-- Cho phép gỡ profile -->
+    <key>PayloadRemovalDisallowed</key>
+    <false/>
+
+    <key>PayloadType</key>
+    <string>Configuration</string>
+
+    <key>PayloadUUID</key>
+    <string>1E95D0A8-AB1E-4E52-94B0-67C6D0EAE102</string>
+
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+
+</dict>
+</plist>
